@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|d:\\workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BB552C3F-046E-4133-8562-19DE1528C8BE}|user-mangement-backend\\user-mangement-backend.csproj|solutionrelative:user-mangement-backend\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "user-mangement-backend\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Controllers\\UserController.cs",
+              "RelativeToolTip": "user-mangement-backend\\Controllers\\UserController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T04:53:50.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "user-mangement-backend\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "user-mangement-backend\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T04:28:14.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "user-mangement-backend\\appsettings.Development.json",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\appsettings.Development.json",
+              "RelativeToolTip": "user-mangement-backend\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T03:44:27.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\appsettings.json",
+              "RelativeDocumentMoniker": "user-mangement-backend\\appsettings.json",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\appsettings.json",
+              "RelativeToolTip": "user-mangement-backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T03:34:32.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "user-mangement-backend\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Services\\AuthService.cs",
+              "RelativeToolTip": "user-mangement-backend\\Services\\AuthService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAvwD4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T03:25:05.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "user-mangement-backend\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "user-mangement-backend\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T03:24:47.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Program.cs",
+              "RelativeDocumentMoniker": "user-mangement-backend\\Program.cs",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Program.cs",
+              "RelativeToolTip": "user-mangement-backend\\Program.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T03:21:06.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "user-mangement-backend\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Workspace\\dotnetprojects\\user-mangement-backend\\user-mangement-backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "user-mangement-backend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T03:15:46.713Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
